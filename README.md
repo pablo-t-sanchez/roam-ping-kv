@@ -1,0 +1,1 @@
+POSIX shell script reading target host and threshold env vars to measure wifi roam latency from markdown table logs into key=value pairs with -q support.
