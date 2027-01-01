@@ -1,0 +1,6 @@
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+
+# CLI_MAX_RETRIES=54418
